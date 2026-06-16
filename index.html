@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Reservas Hoteleras</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sistema de Reservas Hoteleras</h1>
+
+    <nav>
+      <a href="#clientes">Clientes</a>
+      <a href="#tipos">Tipos Habitación</a>
+      <a href="#habitaciones">Habitaciones</a>
+      <a href="#empleados">Empleados</a>
+      <a href="#reservas">Reservas</a>
+      <a href="#pagos">Pagos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#reservaServicios">Reserva Servicios</a>
+      <a href="#reportes">Reportes</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="clientes" class="card">
+      <h2>Registro de Clientes</h2>
+
+      <form id="formClientes">
+        <input type="text" id="nombreCliente" placeholder="Nombre completo" required>
+        <input type="text" id="documentoCliente" placeholder="Documento" required>
+        <input type="text" id="telefonoCliente" placeholder="Teléfono">
+        <input type="email" id="correoCliente" placeholder="Correo">
+        <button type="submit">Guardar Cliente</button>
+      </form>
+
+      <h3>Listado de Clientes</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Documento</th>
+            <th>Teléfono</th>
+            <th>Correo</th>
+          </tr>
+        </thead>
+        <tbody id="tablaClientes"></tbody>
+      </table>
+    </section>
+
+    <section id="reportes" class="card">
+      <h2>Reportes del Sistema</h2>
+
+      <button id="btnReporteClientes">Ver reservas por cliente</button>
+      <button id="btnReporteHabitaciones">Ver ingresos por habitación</button>
+      <button id="btnReporteServicios">Ver servicios más solicitados</button>
+
+      <h3 id="tituloReporte"></h3>
+      <table>
+        <thead id="cabeceraReporte"></thead>
+        <tbody id="cuerpoReporte"></tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <script type="module" src="js/clientes.js"></script>
+  <script type="module" src="js/reportes.js"></script>
+
+</body>
+</html>
